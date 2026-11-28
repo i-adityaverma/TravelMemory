@@ -1,0 +1,17 @@
+pipeline {
+    agent { label '<aditya-ec2>'}
+
+    stages {
+        stage('SSH Check') {
+            steps {
+                sshagent(credentials: ['aditya-ec2-ssh']) {
+                    sh '''
+                        ssh -o BatchMode=yes -o StrictHostKeyChecking=yes \
+                        ubuntu@3.6.86.229 'hostname && docker ps'
+                    '''
+                }
+            }
+        }
+    }
+
+}
