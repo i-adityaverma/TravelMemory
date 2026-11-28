@@ -1,0 +1,11 @@
+Assignment 2 — Travel Memory Deployment
+Name: Aditya Verma
+
+GitHub repository:
+https://github.com/i-adityaverma/TravelMemory
+
+Deployed application:
+https://travel.iadityalabs.xyz
+
+The repository includes the deployment report, screenshots,
+editable draw.io architecture diagram, and deployment configurations.

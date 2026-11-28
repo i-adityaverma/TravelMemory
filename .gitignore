@@ -131,3 +131,6 @@ dist
 
 # macOS directory metadata
 .DS_Store
+
+# assignment-documentation
+docs/deployment.md
